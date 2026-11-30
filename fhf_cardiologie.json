@@ -1302,7 +1302,7 @@
     "groupe_titre": "Haute-Garonne",
     "etablissement": "CENTRE HOSPITALIER COMMINGES PYRENEES (Saint-Gaudens)",
     "fiche_url": "https://etablissements.fhf.fr/annuaire/establishment/structure736-establishment4536",
-    "service_titre": "CARDIOLOGIE / PNEUMOLOGIE",
+    "service_titre": "CARDIOLOGIE  / PNEUMOLOGIE",
     "service_h3": "Dr Jean-Philippe BONNET",
     "email": "jeanphilippe.bonnet@ch-saintgaudens.fr",
     "email_affaires": "johan.berkane@ch-saintgaudens.fr",
@@ -1998,7 +1998,7 @@
     "service_titre": "Cardiologie",
     "service_h3": "Dr Nathalie BAJOLLE",
     "email": "nbajolle@ch-chalonsenchampagne.fr",
-    "email_affaires": "wchabbaz@ch-chalonsenchampagne.fr",
+    "email_affaires": "mfioretti@ch-chalonsenchampagne.fr",
     "plateau_cardio": "Non spécifié / Non"
   },
   {
@@ -3170,12 +3170,12 @@
   {
     "groupe_id": "71",
     "groupe_titre": "Saône-et-Loire",
-    "etablissement": "Centre hospitalier (CHALON-SUR-SAONE)",
+    "etablissement": "Centre Hospitalier Chalon-sur-Saône William Morey (CHALON-SUR-SAONE)",
     "fiche_url": "https://etablissements.fhf.fr/annuaire/establishment/structure1927-establishment5666",
     "service_titre": "Cardiologie",
     "service_h3": "Dr Patrick BUTTARD",
     "email": "patrick.buttard@ch-chalon71.fr",
-    "email_affaires": "sylvain.rollot@ch-chalon71.fr",
+    "email_affaires": "fabrice.cordier@ch-chalon71.fr",
     "plateau_cardio": "Non spécifié / Non"
   },
   {
@@ -4770,7 +4770,7 @@
     "service_titre": "Département de Cardiologie - Soins Intensifs 7B",
     "service_h3": "Pr Jocelyn INAMO",
     "email": "jocelyn.inamo@chu-martinique.fr",
-    "email_affaires": "",
+    "email_affaires": "jean-laurent.bernet@chu-martinique.fr",
     "plateau_cardio": "Non spécifié / Non"
   },
   {
@@ -4781,7 +4781,7 @@
     "service_titre": "Département de Cardiologie 7D",
     "service_h3": "Pr Jocelyn INAMO",
     "email": "jocelyn.inamo@chu-martinique.fr",
-    "email_affaires": "",
+    "email_affaires": "jean-laurent.bernet@chu-martinique.fr",
     "plateau_cardio": "Non spécifié / Non"
   },
   {
